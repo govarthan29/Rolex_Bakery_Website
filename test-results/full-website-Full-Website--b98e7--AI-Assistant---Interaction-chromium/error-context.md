@@ -1,0 +1,53 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Rolex Cakes & Bakery Rolex Cakes & Bakery" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img "Rolex Cakes & Bakery" [ref=e7]
+          - generic [ref=e8]: Rolex Cakes & Bakery
+        - generic [ref=e9]:
+          - link "Home" [ref=e10] [cursor=pointer]:
+            - /url: /
+          - link "Shop" [ref=e11] [cursor=pointer]:
+            - /url: /store
+          - link "Profile" [ref=e12] [cursor=pointer]:
+            - /url: /userProfile
+          - link "Assistant" [ref=e13] [cursor=pointer]:
+            - /url: /ChatBot
+        - generic [ref=e14]:
+          - link "Cart" [ref=e15] [cursor=pointer]:
+            - /url: /cart
+          - link "Login" [ref=e16] [cursor=pointer]:
+            - /url: /login
+    - main [ref=e17]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - img [ref=e23]
+            - generic [ref=e25]:
+              - heading "Rolex Bakery Assistant" [level=2] [ref=e26]
+              - paragraph [ref=e27]: Fast help • Orders • Delivery • Custom cakes
+          - generic [ref=e30]: Online
+        - generic [ref=e32]:
+          - img [ref=e34]
+          - generic [ref=e37]: Hi! 👋 Welcome to Rolex Cakes & Bakery. Ask me about products, orders, delivery, or custom cakes!
+        - generic [ref=e38]:
+          - textbox "Ask about cakes, delivery, order status..." [ref=e39]
+          - button "Send" [ref=e40] [cursor=pointer]
+        - generic [ref=e41]: "Tip: Press Enter to send"
+    - contentinfo [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - heading "Rolex Cakes & Bakery" [level=2] [ref=e45]
+          - paragraph [ref=e46]: Freshly baked happiness, every day.
+        - generic [ref=e47]:
+          - paragraph [ref=e48]: 118, Kasthuriyar Road
+          - paragraph [ref=e49]: Jaffna Town, Sri Lanka, 40000
+          - paragraph [ref=e50]: 📞 +94 212 229 402
+        - paragraph [ref=e52]: © 2026 Rolex Cakes & Bakery. All rights reserved.
+  - region "Notifications Alt+T"
+```

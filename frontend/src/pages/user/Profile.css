@@ -1,0 +1,319 @@
+:root {
+  --bg: #f6f1ea;
+  --bg2: #efe6db;
+  --card: #ffffff;
+  --text: #1c140f;
+  --muted: #6e5d52;
+
+  --primary: #3b241b;
+  --primary2: #241a16;
+
+  --line: rgba(0, 0, 0, 0.08);
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+  --radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.profilePage {
+  padding: 40px 16px 60px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background:
+    radial-gradient(900px 380px at 15% 10%, rgba(59, 36, 27, .10), transparent 60%),
+    radial-gradient(900px 380px at 90% 20%, rgba(36, 26, 22, .08), transparent 62%),
+    var(--bg);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+
+.profileShell,
+.updateShell {
+
+  width: min(980px, 100%);
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .06);
+  backdrop-filter: blur(10px);
+  padding: 18px;
+  animation: fadeUp .5s ease both;
+
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.profileHeader,
+.updateHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+  padding: 8px 6px 14px;
+  border-bottom: 1px solid rgba(0, 0, 0, .05);
+}
+
+.profileTitle {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(26px, 3vw, 40px);
+  color: var(--text);
+}
+
+.profileSub {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-weight: 650;
+}
+
+/* Buttons */
+.btnPrimary {
+  background: linear-gradient(180deg, #3b241b, #241a16);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 14px 26px rgba(36, 26, 22, .22);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.btnPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 32px rgba(36, 26, 22, .28);
+}
+
+.btnGhost {
+  background: rgba(255, 255, 255, .85);
+  border: 1px solid var(--line);
+  color: var(--text);
+  padding: 12px 16px;
+  border-radius: 999px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.btnGhost:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, .10);
+}
+
+/* Layout */
+.profileGrid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.4fr;
+  gap: 16px;
+  padding-top: 16px;
+}
+
+/* Left card */
+.profileCard {
+  background: rgba(255, 255, 255, .92);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, .06);
+  text-align: center;
+}
+
+.avatarWrap {
+  display: flex;
+  justify-content: center;
+}
+
+.avatar {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid rgba(59, 36, 27, .16);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .10);
+  transition: transform .25s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.03);
+}
+
+.nameBlock {
+  margin-top: 12px;
+}
+
+.name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.email {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.badges {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  padding: 8px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 900;
+  border: 1px solid rgba(59, 36, 27, .18);
+  background: rgba(59, 36, 27, .08);
+  color: var(--primary);
+}
+
+.badge.soft {
+  background: rgba(0, 0, 0, .04);
+  border: 1px solid var(--line);
+  color: var(--text);
+}
+
+/* Right card */
+.detailsCard {
+  background: rgba(255, 255, 255, .92);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, .06);
+}
+
+.sectionTitle {
+  margin: 0 0 12px;
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.detailRow {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, .05);
+}
+
+.label {
+  color: var(--muted);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  font-size: 12px;
+}
+
+.value {
+  font-weight: 800;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.noteBox {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 16px;
+  background: rgba(59, 36, 27, .06);
+  border: 1px dashed rgba(59, 36, 27, .20);
+  color: var(--muted);
+  font-weight: 700;
+}
+
+/* Update form */
+.updateForm {
+  padding-top: 16px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 900;
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(0, 0, 0, .14);
+  padding: 12px 12px;
+  outline: none;
+  font-weight: 650;
+  background: rgba(255, 255, 255, .95);
+}
+
+.field textarea {
+  min-height: 108px;
+  resize: none;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: rgba(59, 36, 27, .55);
+  box-shadow: 0 0 0 4px rgba(59, 36, 27, .14);
+}
+
+.hintText {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.formActions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.loadingBox {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .7);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .profileGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .detailRow {
+    grid-template-columns: 120px 1fr;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}

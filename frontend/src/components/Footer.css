@@ -1,0 +1,37 @@
+.siteFooter {
+  background: #241a16;
+  color: #f6f1ea;
+  padding: 60px 6% 30px;
+  margin-top: 0;
+}
+
+.footerContainer {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.footerBrand h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.footerBrand p {
+  color: #d7c8be;
+  margin-bottom: 24px;
+}
+
+.footerInfo p {
+  margin: 6px 0;
+  color: #e6dbd3;
+  font-weight: 500;
+}
+
+.footerBottom {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 14px;
+  color: #bcaea5;
+}

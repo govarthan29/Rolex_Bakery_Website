@@ -1,0 +1,134 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening", "Is anyone there?", "Hey there", "Greetings"],
+      "responses": [
+        "Hello! Welcome to Rolex Cake & Bakery. How can I assist you today?",
+        "Hi there! Looking for delicious cakes or fresh bakery items?",
+        "Welcome to Rolex Cake & Bakery! What would you like to order today?"
+      ]
+    },
+    {
+      "tag": "product_inquiry",
+      "patterns": [
+        "What products do you sell?", "Tell me about your bakery items", "Do you have cakes?", "I want cupcakes",
+        "Show me bakery items", "Available food items", "Do you sell bread?", "What cakes are available?"
+      ],
+      "responses": [
+        "We offer a variety of bakery items including cakes, bread, buns, cupcakes, pastries, and tasty short eats. Would you like to see our menu?",
+        "Our bakery serves fresh cakes, cupcakes, bread, buns, pastries, and short eats daily. Let me know what you would like!"
+      ]
+    },
+    {
+      "tag": "cake_types",
+      "patterns": [
+        "What types of cakes do you have?", "Available cake flavors", "Cake varieties", "What cakes can I order?",
+        "Chocolate cake available?", "Do you have birthday cakes?"
+      ],
+      "responses": [
+        "We offer many cake flavors such as chocolate cake, vanilla cake, butter cake, red velvet cake, and fruit cake. Custom birthday cakes are also available.",
+        "Our popular cakes include chocolate cake, vanilla sponge cake, butter cake, red velvet cake, and custom celebration cakes."
+      ]
+    },
+    {
+      "tag": "offers",
+      "patterns": [
+        "What offers are available?", "Any discounts today?", "Show me your promotions", "Current deals?", "Special offers"
+      ],
+      "responses": [
+        "We currently offer special discounts on selected cakes and combo deals with cupcakes and buns. Check our promotions section for the latest offers!"
+      ]
+    },
+    {
+      "tag": "delivery_info",
+      "patterns": [
+        "How long does delivery take?", "What is your delivery time?", "Is delivery free?", "Delivery charges?", "Do you deliver everywhere?"
+      ],
+      "responses": [
+        "We usually deliver orders within the same day or the next day depending on your location. Delivery charges may apply depending on distance."
+      ]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": [
+        "How can I pay?", "Payment options?", "Do you accept cash?", "Can I pay online?", "Is card payment available?"
+      ],
+      "responses": [
+        "You can pay using debit or credit cards, online payment, or choose cash on delivery."
+      ]
+    },
+    {
+      "tag": "order_tracking",
+      "patterns": [
+        "Where is my order?", "Track my order", "Order status", "Has my delivery started?", "When will I get my order?"
+      ],
+      "responses": [
+        "Please enter your order ID to track your order status. You can also check your email confirmation for updates."
+      ]
+    },
+    {
+      "tag": "custom_cakes",
+      "patterns": [
+        "Can I order a custom cake?", "Birthday cake order", "Custom cake design", "Do you make special cakes?",
+        "Wedding cake order"
+      ],
+      "responses": [
+        "Yes! We create custom cakes for birthdays, weddings, and special events. Please contact us with your design and size requirements."
+      ]
+    },
+    {
+      "tag": "contact_support",
+      "patterns": [
+        "I need help", "Contact customer service", "How do I reach you?", "Talk to a representative", "Support needed"
+      ],
+      "responses": [
+        "You can contact our support team through the contact form on our website or email us at support@rolexbakery.lk."
+      ]
+    },
+    {
+      "tag": "store_location",
+      "patterns": [
+        "Where is your shop?", "Do you have a physical store?", "Can I visit the bakery?", "Store location"
+      ],
+      "responses": [
+        "Yes! Rolex Cake & Bakery has a physical store where you can visit and buy fresh bakery items. Please check our website for the exact location and opening hours."
+      ]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": [
+        "Can I return a product?", "What's your return policy?", "How do I return an item?", "Do you accept returns?",
+        "Return my order"
+      ],
+      "responses": [
+        "Due to food safety regulations, bakery products cannot be returned once purchased. However, if there is a quality issue with your order, please contact our support team and we will assist you."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Appreciate it", "Thanks a lot", "Thank you very much"],
+      "responses": [
+        "You're most welcome!",
+        "Glad I could help. Enjoy your delicious treats from Rolex Cake & Bakery!",
+        "Happy to help!"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you", "Talk to you later", "Catch you later"],
+      "responses": [
+        "Goodbye! We hope to see you again at Rolex Cake & Bakery!",
+        "Take care! Enjoy your bakery treats."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [""],
+      "responses": [
+        "Sorry, I didn’t understand that. Could you please ask in another way?",
+        "I’m not sure how to respond to that. Please try asking something else about our bakery."
+      ]
+    }
+  ]
+}

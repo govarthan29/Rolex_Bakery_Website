@@ -1,0 +1,87 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Rolex Cakes & Bakery Rolex Cakes & Bakery" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img "Rolex Cakes & Bakery" [ref=e7]
+          - generic [ref=e8]: Rolex Cakes & Bakery
+        - generic [ref=e9]:
+          - link "Home" [ref=e10] [cursor=pointer]:
+            - /url: /
+          - link "Shop" [ref=e11] [cursor=pointer]:
+            - /url: /store
+          - link "Profile" [ref=e12] [cursor=pointer]:
+            - /url: /userProfile
+          - link "Assistant" [ref=e13] [cursor=pointer]:
+            - /url: /ChatBot
+        - generic [ref=e14]:
+          - link "Cart" [ref=e15] [cursor=pointer]:
+            - /url: /cart
+          - link "Login" [ref=e16] [cursor=pointer]:
+            - /url: /login
+    - main [ref=e17]:
+      - generic [ref=e18]:
+        - navigation [ref=e21]:
+          - list [ref=e22]:
+            - listitem [ref=e23]:
+              - link "Dashboard" [ref=e24] [cursor=pointer]:
+                - /url: /admin/dashboard
+                - text: Dashboard
+            - listitem [ref=e25]:
+              - button "Product" [ref=e27] [cursor=pointer]:
+                - generic [ref=e28]: Product
+            - listitem [ref=e29]:
+              - link "Orders" [ref=e30] [cursor=pointer]:
+                - /url: /admin/orders
+                - text: Orders
+            - listitem [ref=e31]:
+              - link "Users" [ref=e32] [cursor=pointer]:
+                - /url: /admin/users
+                - text: Users
+            - listitem [ref=e33]:
+              - link "Reviews" [ref=e34] [cursor=pointer]:
+                - /url: /admin/reviews
+                - text: Reviews
+        - generic [ref=e35]:
+          - heading "Admin Dashboard" [level=1] [ref=e36]
+          - generic [ref=e37]:
+            - heading "Total Revenue" [level=4] [ref=e38]
+            - heading "Rs 0.00" [level=2] [ref=e39]
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - generic [ref=e42]:
+                - generic [ref=e43]: Products
+                - generic [ref=e44]: "0"
+              - link "View Details →" [ref=e45] [cursor=pointer]:
+                - /url: /admin/products
+            - generic [ref=e46]:
+              - generic [ref=e47]:
+                - generic [ref=e48]: Orders
+                - generic [ref=e49]: "0"
+              - link "View Details →" [ref=e50] [cursor=pointer]:
+                - /url: /admin/orders
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]: Users
+                - generic [ref=e54]: "0"
+              - link "View Details →" [ref=e55] [cursor=pointer]:
+                - /url: /admin/users
+            - generic [ref=e57]:
+              - generic [ref=e58]: Out of Stock
+              - generic [ref=e59]: "0"
+    - contentinfo [ref=e60]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - heading "Rolex Cakes & Bakery" [level=2] [ref=e63]
+          - paragraph [ref=e64]: Freshly baked happiness, every day.
+        - generic [ref=e65]:
+          - paragraph [ref=e66]: 118, Kasthuriyar Road
+          - paragraph [ref=e67]: Jaffna Town, Sri Lanka, 40000
+          - paragraph [ref=e68]: 📞 +94 212 229 402
+        - paragraph [ref=e70]: © 2026 Rolex Cakes & Bakery. All rights reserved.
+  - region "Notifications Alt+T"
+```

@@ -1,0 +1,79 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Rolex Cakes & Bakery Rolex Cakes & Bakery" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img "Rolex Cakes & Bakery" [ref=e7]
+          - generic [ref=e8]: Rolex Cakes & Bakery
+        - generic [ref=e9]:
+          - link "Home" [ref=e10] [cursor=pointer]:
+            - /url: /
+          - link "Shop" [ref=e11] [cursor=pointer]:
+            - /url: /store
+          - link "Profile" [ref=e12] [cursor=pointer]:
+            - /url: /userProfile
+          - link "Assistant" [ref=e13] [cursor=pointer]:
+            - /url: /ChatBot
+        - generic [ref=e14]:
+          - link "Cart" [ref=e15] [cursor=pointer]:
+            - /url: /cart
+          - link "Login" [ref=e16] [cursor=pointer]:
+            - /url: /login
+    - main [ref=e17]:
+      - generic [ref=e18]:
+        - heading "cake" [level=1] [ref=e19]
+        - generic [ref=e21] [cursor=pointer]:
+          - img "cake" [ref=e23]
+          - generic [ref=e24]:
+            - paragraph [ref=e25]:
+              - strong [ref=e26]: "Product ID:"
+              - text: 69bc2e5d380773b222d62852
+            - paragraph [ref=e27]:
+              - strong [ref=e28]: "Description:"
+              - text: low sugar cake
+            - paragraph [ref=e29]:
+              - strong [ref=e30]: "Price:"
+              - text: Rs 25000
+            - paragraph [ref=e31]:
+              - strong [ref=e32]: "Quantity:"
+              - text: 1 kg
+            - paragraph [ref=e33]:
+              - strong [ref=e34]: "Stock:"
+              - text: "4"
+            - paragraph [ref=e35]:
+              - strong [ref=e36]: "Status:"
+              - text: In Stock
+            - paragraph [ref=e37]:
+              - strong [ref=e38]: "Seller:"
+              - text: rolex
+            - generic [ref=e39]:
+              - button "-" [ref=e40]
+              - spinbutton [ref=e41]: "1"
+              - button "+" [ref=e42]
+            - generic [ref=e43]:
+              - generic [ref=e44]:
+                - text: ★★★★★
+                - generic: ★★★★★
+              - generic [ref=e45]: (0 Reviews)
+            - button "Add to Cart" [active] [ref=e46]
+            - button "Submit Your Review" [ref=e47]
+        - generic [ref=e48]:
+          - heading "Other's Reviews:" [level=3] [ref=e49]
+          - separator [ref=e50]
+          - paragraph [ref=e51]: No reviews yet.
+    - contentinfo [ref=e52]:
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - heading "Rolex Cakes & Bakery" [level=2] [ref=e55]
+          - paragraph [ref=e56]: Freshly baked happiness, every day.
+        - generic [ref=e57]:
+          - paragraph [ref=e58]: 118, Kasthuriyar Road
+          - paragraph [ref=e59]: Jaffna Town, Sri Lanka, 40000
+          - paragraph [ref=e60]: 📞 +94 212 229 402
+        - paragraph [ref=e62]: © 2026 Rolex Cakes & Bakery. All rights reserved.
+  - region "Notifications Alt+T"
+```

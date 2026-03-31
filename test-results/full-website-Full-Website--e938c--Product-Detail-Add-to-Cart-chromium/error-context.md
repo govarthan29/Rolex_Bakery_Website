@@ -1,0 +1,80 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Rolex Cakes & Bakery Rolex Cakes & Bakery" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img "Rolex Cakes & Bakery" [ref=e7]
+          - generic [ref=e8]: Rolex Cakes & Bakery
+        - generic [ref=e9]:
+          - link "Home" [ref=e10] [cursor=pointer]:
+            - /url: /
+          - link "Shop" [ref=e11] [cursor=pointer]:
+            - /url: /store
+          - link "Profile" [ref=e12] [cursor=pointer]:
+            - /url: /userProfile
+          - link "Assistant" [ref=e13] [cursor=pointer]:
+            - /url: /ChatBot
+        - generic [ref=e14]:
+          - link "Cart" [ref=e15] [cursor=pointer]:
+            - /url: /cart
+          - link "Login" [ref=e16] [cursor=pointer]:
+            - /url: /login
+    - main [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - heading "Rolex Cakes & Bakery" [level=1] [ref=e21]
+            - paragraph [ref=e22]: Explore fresh bakes, ingredients & sweet essentials
+          - generic [ref=e23]:
+            - generic [ref=e24]:
+              - generic [ref=e25]: Search
+              - textbox "Search products..." [ref=e26]
+            - generic [ref=e27]:
+              - generic [ref=e28]: Category
+              - combobox [ref=e29] [cursor=pointer]:
+                - option "All Categories" [selected]
+                - option "Cakes"
+                - option "Pastries"
+                - option "Breads"
+                - option "Cookies"
+                - option "Snacks"
+        - generic [ref=e31]:
+          - text: Showing
+          - generic [ref=e32]: "1"
+          - text: items
+        - generic [ref=e34]:
+          - link "cake" [ref=e35] [cursor=pointer]:
+            - /url: /product/69bc2e5d380773b222d62852
+            - img "cake" [ref=e36]
+          - generic [ref=e37]:
+            - generic [ref=e38]:
+              - heading "cake" [level=2] [ref=e39]
+              - generic [ref=e40]: Special Occasion Cakes
+            - generic [ref=e41]:
+              - generic [ref=e42]: Rs 25000
+              - generic [ref=e43]:
+                - text: "Qty:"
+                - generic [ref=e44]: 1 kg
+            - generic [ref=e45]:
+              - generic [ref=e46]:
+                - text: ★★★★★
+                - generic: ★★★★★
+              - generic [ref=e47]: (0)
+            - link "View Details →" [ref=e49] [cursor=pointer]:
+              - /url: /product/69bc2e5d380773b222d62852
+    - contentinfo [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "Rolex Cakes & Bakery" [level=2] [ref=e53]
+          - paragraph [ref=e54]: Freshly baked happiness, every day.
+        - generic [ref=e55]:
+          - paragraph [ref=e56]: 118, Kasthuriyar Road
+          - paragraph [ref=e57]: Jaffna Town, Sri Lanka, 40000
+          - paragraph [ref=e58]: 📞 +94 212 229 402
+        - paragraph [ref=e60]: © 2026 Rolex Cakes & Bakery. All rights reserved.
+  - region "Notifications Alt+T"
+```

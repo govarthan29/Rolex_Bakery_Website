@@ -1,0 +1,11 @@
+.app-wrapper {
+    display: block;
+}
+
+/* User panel content: pad to clear exactly 132px header with NO gap */
+.user-main-wrapper {
+    padding-top: 132px;
+}
+
+/* Admin panel content: padding is handled internally via adminDashboard.css */
+.admin-main-wrapper {}
